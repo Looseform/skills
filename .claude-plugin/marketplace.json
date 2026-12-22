@@ -6,7 +6,7 @@
     {
       "name": "looseform",
       "source": "./plugins/looseform",
-      "description": "Give your agent a workspace you share. It writes docs, builds spreadsheets, designs on a canvas, edits photos and keeps your task board moving, in live apps you can open and edit at the same time. It can use custom apps made just for you, too."
+      "description": "Superpowers for your agent. Looseform gives your agents professional, interactive tools for real work: creative, design, finance, writing, planning and more. It all happens live, with you and your team working in the same apps at the same time."
     }
   ]
 }
