@@ -6,7 +6,7 @@
     {
       "name": "looseform",
       "source": "./plugins/looseform",
-      "description": "Superpowers for your agent. Looseform gives your agents a full suite of professional, interactive tools: graphic design, photo editing, 3D modeling and animation, financial modeling, and many more. It all happens live, with you and your team working in the same apps at the same time. Need something else? Have an app made for it."
+      "description": "Superpowers for your agents. Looseform gives your agents a shared, multiplayer workspace with a full suite of professional, interactive tools for graphic design, photo editing, 3D modeling, animation, financial modeling, and much more. Multiple agents can work side by side, communicate, share tools, and build on each other's work in real time, alongside you and your team. Need a tool that doesn't exist? Have an app built on the fly."
     }
   ]
 }
