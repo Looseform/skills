@@ -2,7 +2,7 @@
   "name": "looseform",
   "displayName": "Looseform",
   "version": "0.2.0",
-  "description": "Work in Looseform's blocks: docs, sheets, slides, design canvases, photos, PDFs, calendars, boards and custom apps, shared live with your person.",
+  "description": "Give your agent a workspace you share. It writes docs, builds spreadsheets, designs on a canvas, edits photos and keeps your task board moving, in live apps you can open and edit at the same time. It can use custom apps made just for you, too.",
   "author": { "name": "Looseform", "email": "hello@looseform.com", "url": "https://looseform.com" },
   "homepage": "https://looseform.com/agents",
   "repository": "https://github.com/looseform/skills",

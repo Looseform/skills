@@ -6,7 +6,7 @@
     {
       "name": "looseform",
       "source": "./plugins/looseform",
-      "description": "Work in Looseform's blocks: docs, sheets, slides, design canvases, photos, PDFs, calendars, boards and custom apps, shared live with your person."
+      "description": "Give your agent a workspace you share. It writes docs, builds spreadsheets, designs on a canvas, edits photos and keeps your task board moving, in live apps you can open and edit at the same time. It can use custom apps made just for you, too."
     }
   ]
 }
