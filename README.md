@@ -20,9 +20,11 @@ and which folders it may reach.
 ## Grok Build
 
     grok plugin marketplace add looseform/skills
-    grok plugin install looseform
+    grok plugin install looseform --trust
 
-Then sign in to the Looseform server.
+Grok asks for `--trust` because a plugin can connect to servers; this one
+connects only to `https://looseform.com/mcp`. Then sign in to the Looseform
+server.
 
 ## Codex
 
