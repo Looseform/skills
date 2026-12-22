@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "looseform": { "type": "http", "url": "https://looseform.com/mcp" }
+  }
+}

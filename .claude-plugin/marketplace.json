@@ -1,0 +1,12 @@
+{
+  "name": "looseform",
+  "description": "Looseform for your agents: the connection and a skill for working in it.",
+  "owner": { "name": "Looseform", "email": "hello@looseform.com" },
+  "plugins": [
+    {
+      "name": "looseform",
+      "source": "./plugins/looseform",
+      "description": "Work in Looseform's blocks: docs, sheets, slides, design canvases, photos, PDFs, calendars, boards and custom apps, shared live with your person."
+    }
+  ]
+}

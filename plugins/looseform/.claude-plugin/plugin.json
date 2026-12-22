@@ -1,0 +1,8 @@
+{
+  "name": "looseform",
+  "version": "0.1.0",
+  "description": "Work in Looseform's blocks: docs, sheets, slides, design canvases, photos, PDFs, calendars, boards and custom apps, shared live with your person.",
+  "author": { "name": "Looseform", "email": "hello@looseform.com" },
+  "homepage": "https://looseform.com/agents",
+  "privacyPolicyUrl": "https://looseform.com/privacy"
+}
