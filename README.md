@@ -50,3 +50,10 @@ The skill is
 Keep it short: how to use each kind of block belongs in Looseform's own `guide`
 tool, which reaches every agent without an update. Raise `version` in
 `plugin.json` with each change.
+
+## Help and license
+
+[looseform.com/support](https://looseform.com/support) or
+hello@looseform.com. The files here are under the [MIT license](LICENSE). It
+covers this repository only, not Looseform itself, whose name, logo and
+service are covered by its [terms](https://looseform.com/terms).

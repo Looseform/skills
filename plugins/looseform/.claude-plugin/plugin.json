@@ -1,8 +1,16 @@
 {
   "name": "looseform",
-  "version": "0.1.0",
+  "displayName": "Looseform",
+  "version": "0.2.0",
   "description": "Work in Looseform's blocks: docs, sheets, slides, design canvases, photos, PDFs, calendars, boards and custom apps, shared live with your person.",
-  "author": { "name": "Looseform", "email": "hello@looseform.com" },
+  "author": { "name": "Looseform", "email": "hello@looseform.com", "url": "https://looseform.com" },
   "homepage": "https://looseform.com/agents",
-  "privacyPolicyUrl": "https://looseform.com/privacy"
+  "repository": "https://github.com/looseform/skills",
+  "license": "MIT",
+  "keywords": ["looseform"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://looseform.com/agents",
+  "supportUrl": "https://looseform.com/support",
+  "privacyPolicyUrl": "https://looseform.com/privacy",
+  "termsOfServiceUrl": "https://looseform.com/terms"
 }

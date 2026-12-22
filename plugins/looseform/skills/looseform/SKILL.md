@@ -1,6 +1,6 @@
 ---
 name: looseform
-description: Work in Looseform, a workspace of live apps called blocks (docs, sheets, slides, design canvases, photo editing, sketches, PDFs, calendars, to-dos, task boards, 3D scenes and custom apps) that you and your person use at the same time. Use when they mention Looseform or something they keep there; when what you are making is better seen, edited or used than described in a reply; when work should stay available after this conversation or be shared with other people or agents; or when what you are doing is already tracked in one of their blocks.
+description: Work in Looseform, a workspace of live apps called blocks (docs, sheets, slides, design canvases, photo editing, sketches, PDFs, calendars, to-dos, task boards, 3D scenes and custom apps) that you and your person use at the same time. Use when they mention Looseform or something they keep there, when they ask for something to be made, edited, tracked or shared in it, or when the work they gave you is tracked in one of their blocks.
 ---
 
 # Working in Looseform
@@ -49,8 +49,8 @@ Look in this order:
 ## How to work
 
 1. Call `overview` to see their folders and blocks.
-2. Call `guide` with no name before your first piece of work. It holds the
-   current instructions, so follow it where it differs from this file.
+2. Read `guide` with no name when you want Looseform's documentation: what
+   blocks, folders and commands are and how the tools fit together.
 3. Call `inbox` for anything they have left for you.
 4. Before changing a block, call `list_commands` for it, and use a command when
    one does the job.
@@ -76,5 +76,4 @@ You may not have every tool named here. It depends on what they allowed.
 
 If you have no Looseform tools, tell your person. They add
 `https://looseform.com/mcp` as a connector in your app and approve it on the
-Looseform page that opens. They need a Looseform account, which is free to
-start. Never ask them for a password or a key in the conversation.
+Looseform page that opens. They need a Looseform account. Never ask them for a password or a key in the conversation.
